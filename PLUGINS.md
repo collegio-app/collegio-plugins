@@ -140,7 +140,7 @@ Je kunt de volgende gebeurtenissen gebruiken:
 | Gebeurtenis      | Wanneer                               | Beschikbare waarden |
 | ---------------- | ------------------------------------- | ------------------- |
 | `app_gestart`    | Collegio wordt gestart                | —                   |
-| `dagstart`       | Bij de start van de dag               | —                   |
+| `dagstart`       | Collegio opent voor het eerst die dag | —                   |
 | `college_binnen` | Er is een nieuw college binnengekomen | `{vak}`, `{titel}`  |
 | `ophalen_klaar`  | Het ophalen van colleges is afgerond  | `{aantal}`          |
 | `taak_afgevinkt` | Een taak is afgevinkt                 | `{titel}`, `{vak}`  |
