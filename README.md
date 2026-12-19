@@ -29,7 +29,7 @@ Collegio controleert vervolgens je plugin en maakt het pluginpakket aan. Dit pak
 
 De pluginwinkel gebruikt een paar controles om te voorkomen dat er ongewenste of aangepaste plugins worden geïnstalleerd.
 
-- `index.json` bevat de lijst met beschikbare plugins. De beheerder ondertekent deze lijst met `index.json.sig`. Collegio toont het label **Geverifieerd** alleen wanneer de handtekening geldig is.
+- `index.json` bevat de lijst met beschikbare plugins. De beheerder ondertekent deze lijst met `index.json.sig`. Collegio toont het label **Nagelezen** alleen wanneer de handtekening geldig is.
 - Elk pluginpakket heeft een eigen SHA-256-controlecijfer. Bij het installeren controleert Collegio of het pakket overeenkomt met dit cijfer.
 - Een plugin die misbruik maakt van deze mogelijkheden kan worden verwijderd. Ook ontwikkelaarssleutels kunnen worden ingetrokken.
 
