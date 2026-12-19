@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Handleiding voor makers
+    url: https://github.com/collegio-app/collegio-plugins/blob/main/PLUGINS.md
+    about: Hoe je een thema of uitbreiding voor Collegio maakt.
