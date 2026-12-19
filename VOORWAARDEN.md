@@ -12,7 +12,7 @@ Collegio bestaat uit een desktopapplicatie en een bijbehorende pluginwinkel. Via
 
 Collegio wordt beheerd door:
 
-**Beheerder:** de maker van Collegio  
+**Beheerder:** Collegio  
 **Contact:** zooinughmerzui@gmail.com
 
 In deze voorwaarden is 'de beheerder' degene die hierboven staat vermeld, en 'de gebruiker' iedereen die Collegio of de pluginwinkel gebruikt.
