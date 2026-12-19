@@ -12,9 +12,9 @@ Er zijn twee soorten plugins:
 | ------------------- | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
 | **Wat bevat het?**  | Thema's, samenvattingsstijlen, meldingsregels en instellingen | Alles wat een instellingen-plugin kan, plus Python-code (`plugin.py`)                                               |
 | **Voert code uit?** | Nee                                                           | Ja                                                                                                                  |
-| **Delen**           | Iedereen kan hem maken en delen                               | Iedereen kan hem maken, maar hij wordt alleen geladen als hij **Geverifieerd** is of in je eigen ontwikkelmap staat |
+| **Delen**           | Iedereen kan hem maken en delen                               | Iedereen kan hem maken, maar hij wordt alleen geladen als hij **Nagelezen** is of in je eigen ontwikkelmap staat |
 
-Code-plugins worden eerst nagekeken voordat ze in de winkel beschikbaar komen. Na goedkeuring krijgen ze het label **Geverifieerd**.
+Code-plugins worden eerst nagekeken voordat ze in de winkel beschikbaar komen. Na goedkeuring krijgen ze het label **Nagelezen**.
 
 ## plugin.json
 
@@ -66,7 +66,7 @@ Vraag alleen de rechten aan die je plugin daadwerkelijk nodig heeft.
 
 **Opnames en transcripten verlaten nooit de computer van de student.**
 
-Plugins die opnames of transcripten naar buiten sturen, worden niet Geverifieerd en worden uit de winkel verwijderd.
+Plugins die opnames of transcripten naar buiten sturen, krijgen het label **Nagelezen** niet en worden uit de winkel verwijderd.
 
 ## Instellingen-plugins
 
@@ -274,6 +274,6 @@ Je kunt plugins rechtstreeks vanuit Collegio maken en publiceren.
    Claude kan hiermee je plugin bekijken en aanpassen, maar heeft alleen schrijftoegang tot je pluginmap. Collegio zelf blijft buiten bereik.
 4. **Test je plugin.** Klik op **Herladen** om de wijzigingen in te laden.
 5. **Publiceer je plugin.** Klik op **Publiceren**. Collegio controleert de plugin, verhoogt de versie, maakt het pakket en berekent het controlecijfer. Daarna wordt de aanmelding voor de pluginwinkel geopend. Upload het pakket als release naar je eigen GitHub-repository en dien de aanmelding in.
-6. **Publiceer updates op dezelfde manier.** Instellingen-plugins worden automatisch gecontroleerd. Code-plugins worden eerst nagekeken voordat ze het label **Geverifieerd** krijgen.
+6. **Publiceer updates op dezelfde manier.** Instellingen-plugins worden automatisch gecontroleerd. Code-plugins worden eerst nagekeken voordat ze het label **Nagelezen** krijgen.
 
 Na goedkeuring verschijnt je plugin in de winkel en kunnen andere Collegio-gebruikers hem installeren.
