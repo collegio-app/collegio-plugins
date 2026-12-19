@@ -60,22 +60,33 @@
   .uitleg h2 { font-size: 17px; font-weight: 500; margin: 0 0 6px; }
   .uitleg p { margin: 0 auto; color: var(--tekst-2); max-width: 300px; }
   footer { text-align: center; color: var(--zacht); font-size: 13px; padding: 24px; }
+  footer a { color: inherit; margin: 0 6px; }
+  .held .knoppen { margin-top: 20px; font-size: 14px; }
+  .held .knoppen a { color: #fff; }
+  .download { max-width: 1120px; margin: 0 auto; padding: 48px 24px; display: flex; gap: 32px; align-items: center; flex-wrap: wrap; }
+  .download .tekst { flex: 1 1 380px; }
+  .download h2 { font-size: 22px; font-weight: 400; margin: 0 0 8px; }
+  .download p { margin: 0 0 10px; color: var(--tekst-2); max-width: 620px; }
+  .download .klein { font-size: 13px; color: var(--zacht); }
+  .download .knop { height: 48px; padding: 0 24px; font-size: 16px; }
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 </style>
 </head>
 <body>
 <header><div class="balk"><img src="logo.svg" alt=""><b>Collegio-plugins</b>
-  <nav><a href="https://github.com/collegio-app/collegio-plugins/blob/main/PLUGINS.md">Zelf maken</a><a href="https://github.com/collegio-app/collegio-plugins">GitHub</a></nav></div></header>
+  <nav><a href="#downloaden">Collegio downloaden</a><a href="https://github.com/collegio-app/collegio-plugins/blob/main/PLUGINS.md">Zelf maken</a><a href="https://github.com/collegio-app/collegio-plugins">GitHub</a></nav></div></header>
 <section class="held">
   <h1>Plugins voor Collegio</h1>
   <p>Thema's en handige extra's, gemaakt door studenten.</p>
   <input class="zoek" type="search" placeholder="Zoek een thema of plugin" aria-label="Plugins zoeken">
+  <div class="knoppen">Heb je Collegio nog niet? <a href="#downloaden">Download het hier, gratis</a>.</div>
 </section>
 <main>
   <div class="gereedschap" role="toolbar" aria-label="Filter">
     <button class="chip" data-f="alles" aria-pressed="true">Alles</button>
     <button class="chip" data-f="thema" aria-pressed="false">Thema's</button>
     <button class="chip" data-f="uitbreiding" aria-pressed="false">Uitbreidingen</button>
+    <span class="hint">Installeren opent Collegio. Je ziet eerst wat de plugin doet.</span>
   </div>
   <div id="lijst" class="raster" aria-live="polite"></div>
 </main>
@@ -87,7 +98,15 @@
   <div><div class="rond"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div>
     <h2>Zelf iets maken</h2><p>Een idee voor een thema of extra functie? Bouw het in Collegio en zet het hier neer. <a href="https://github.com/collegio-app/collegio-plugins/blob/main/PLUGINS.md">Zo werkt het</a></p></div>
 </div></section>
-<footer>Collegio-plugins · <a href="https://github.com/collegio-app/collegio-plugins/issues/new">Probleem melden</a></footer>
+<section class="download" id="downloaden" aria-label="Collegio downloaden">
+  <div class="tekst"><h2>Collegio downloaden</h2>
+    <p>Collegio zet je colleges, slides en oefentoetsen om in doorzoekbaar studiemateriaal, met samenvattingen, oefenvragen en een planning. Alles blijft op je eigen computer. Gratis, voor Windows 10 en 11.</p>
+    <p>Download het bestand, dubbelklik erop en volg het venster. Je hoeft niets anders te installeren; Collegio regelt de rest zelf.</p>
+    <p class="klein">Dit is een testversie. Windows kan de eerste keer melden dat het je pc heeft beveiligd. Klik dan op <b>Meer informatie</b> en daarna op <b>Toch uitvoeren</b>. Dat komt doordat Collegio nog geen betaald certificaat heeft, niet doordat er iets mis is met het bestand.</p></div>
+  <div><a class="knop" href="https://github.com/collegio-app/collegio/releases/download/v0.4.0/Collegio-Setup.exe">Download Collegio</a>
+    <p class="klein" style="margin-top:10px"><a href="https://github.com/collegio-app/collegio/releases">Alle versies</a> · <a href="https://github.com/collegio-app/collegio">Broncode</a></p></div>
+</section>
+<footer>Collegio-plugins · <a href="https://github.com/collegio-app/collegio-plugins/blob/main/VOORWAARDEN.md">Voorwaarden</a> · <a href="https://github.com/collegio-app/collegio-plugins/blob/main/PRIVACY.md">Privacy</a> · <a href="https://github.com/collegio-app/collegio-plugins/blob/main/SECURITY.md">Beveiligingsprobleem melden</a> · <a href="https://github.com/collegio-app/collegio-plugins/issues/new">Probleem melden</a></footer>
 <script>
 const KLEUR = [["#e8eaf6", "#303f9f"], ["#fef7e0", "#8a6100"], ["#e6f4ea", "#137333"], ["#feefe3", "#b3540a"], ["#f1f3f4", "#3c4043"]];
 const RECHT = { netwerk: "maakt verbinding met internet", inloggen: "opent een inlogvenster", bestanden_lezen: "leest je collegemateriaal",
