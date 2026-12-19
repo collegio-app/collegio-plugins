@@ -6,6 +6,8 @@ Deze repository bevat de plugins voor [Collegio](https://collegio-app.github.io/
 
 Je kunt plugins ook rechtstreeks vanuit Collegio installeren via Plugins › Ontdekken.
 
+Collegio zelf download je op [de winkelpagina](https://collegio-app.github.io/collegio-plugins/#downloaden) of onder [Releases](https://github.com/collegio-app/collegio/releases). Het is gratis en werkt op Windows 10 en 11.
+
 ## Plugins
 
 Er zijn twee soorten plugins:
@@ -33,4 +35,9 @@ De pluginwinkel gebruikt een paar controles om te voorkomen dat er ongewenste of
 - Elk pluginpakket heeft een eigen SHA-256-controlecijfer. Bij het installeren controleert Collegio of het pakket overeenkomt met dit cijfer.
 - Een plugin die misbruik maakt van deze mogelijkheden kan worden verwijderd. Ook ontwikkelaarssleutels kunnen worden ingetrokken.
 
-Problemen of misbruik melden kan via een [issue](../../issues/new).
+Problemen of misbruik melden kan via een [issue](../../issues/new). Een beveiligingsprobleem meld je niet openbaar, maar zoals beschreven in [SECURITY.md](SECURITY.md).
+
+## Voorwaarden en privacy
+
+- **[Voorwaarden](VOORWAARDEN.md)** – Wat je van Collegio en de pluginwinkel mag verwachten, en wat niet.
+- **[Privacyverklaring](PRIVACY.md)** – Welke gegevens er verwerkt worden, door wie, en wat je rechten zijn.
