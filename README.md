@@ -23,7 +23,7 @@ Iedereen kan een plugin maken en publiceren. Zo werkt het:
 2. Vraag [ontwikkelaarstoegang aan](../../issues/new?template=ontwikkelaar.yml). Je ontvangt een persoonlijke sleutel waarmee je de ontwikkelaarsmodus in Collegio kunt inschakelen.
 3. Maak je plugin via Plugins › Ontwikkelen in Collegio en klik op **Publiceren**.
 
-Collegio maakt vervolgens het pluginpakket aan, uploadt dit als release naar je eigen repository en opent automatisch een ingevulde [aanmelding](../../issues/new?template=plugin.yml).
+Collegio controleert vervolgens je plugin en maakt het pluginpakket aan. Dit pakket zet je zelf als release in je eigen repository. Daarna opent Collegio automatisch een ingevulde [aanmelding](../../issues/new?template=plugin.yml), die je alleen nog hoeft in te dienen.
 
 ## Beheer en controle
 
