@@ -1,0 +1,35 @@
+name: Plugin aanmelden of bijwerken
+description: Zet je plugin (of een nieuwe versie) in de Collegio-winkel.
+title: "Plugin: "
+labels: ["plugin"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gebruik in Collegio de knop **Publiceren** (Plugins › Ontwikkelen): die vult dit formulier voor je in.
+        Upload eerst het pakket als release in je eigen GitHub-repo en controleer het downloadadres hieronder.
+  - type: textarea
+    id: entry
+    attributes:
+      label: Gegevens van de plugin
+      description: Door Collegio ingevuld. Pas alleen het downloadadres aan als dat niet klopt.
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: toelichting
+    attributes:
+      label: Wat is er nieuw of veranderd?
+    validations:
+      required: false
+  - type: checkboxes
+    id: regels
+    attributes:
+      label: Regels
+      options:
+        - label: Mijn plugin stuurt geen opnames of transcripten van de computer weg.
+          required: true
+        - label: Alle rechten en de domeinen waar gegevens heen gaan, staan in plugin.json.
+          required: true
+        - label: Ik heb de plugin zelf getest in Collegio.
+          required: true
