@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Collegio-plugins</title>
+<meta name="description" content="Thema's en uitbreidingen voor Collegio, gemaakt door studenten.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<style>
+  :root { --bg: #f5f6f8; --vlak: #fff; --tekst: #202124; --tekst-2: #3c4043; --zacht: #5f6368; --lijn: #e8eaed; --lijn-sterk: #dadce0;
+    --accent: #3f51b5; --accent-donker: #303f9f; --accent-licht: #e8eaf6; --goed: #137333; --goed-licht: #e6f4ea; --waarsch: #b3540a; --waarsch-licht: #fef7e0;
+    --schaduw: 0 1px 2px rgba(60,64,67,.3), 0 1px 3px 1px rgba(60,64,67,.15); --schaduw-hoog: 0 1px 3px rgba(60,64,67,.3), 0 4px 8px 3px rgba(60,64,67,.15); }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.5 Roboto, "Segoe UI", system-ui, -apple-system, sans-serif; color: var(--tekst); background: var(--bg); -webkit-font-smoothing: antialiased; }
+  a { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  header { background: var(--vlak); border-bottom: 1px solid var(--lijn); }
+  .balk { max-width: 1120px; margin: 0 auto; padding: 12px 24px; display: flex; align-items: center; gap: 12px; }
+  .balk img { width: 32px; height: 32px; }
+  .balk b { font-size: 20px; font-weight: 400; color: var(--tekst-2); }
+  .balk nav { margin-left: auto; display: flex; gap: 4px; }
+  .balk nav a { text-decoration: none; padding: 8px 12px; border-radius: 4px; font-weight: 500; }
+  .balk nav a:hover { background: #f1f3fa; }
+  .held { background: var(--accent); color: #fff; text-align: center; padding: 56px 24px 64px; }
+  .held h1 { font-size: 36px; font-weight: 400; margin: 0 0 8px; }
+  .held p { margin: 0 auto 28px; font-size: 17px; opacity: .9; max-width: 560px; }
+  .held .zoek { display: block; margin: 0 auto; width: min(560px, 100%); height: 52px; border-radius: 26px; font-size: 16px; padding: 0 24px; box-shadow: 0 2px 6px rgba(0,0,0,.25); }
+  main { max-width: 1120px; margin: 0 auto; padding: 28px 24px 56px; }
+  .gereedschap { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 20px; }
+  .gereedschap .hint { margin-left: auto; color: var(--zacht); font-size: 13px; }
+  .chip { cursor: pointer; height: 32px; padding: 0 14px; border-radius: 16px; border: 1px solid var(--lijn-sterk); background: var(--vlak); font: 500 13px inherit; color: var(--tekst-2); }
+  .chip[aria-pressed="true"] { background: var(--accent-licht); color: var(--accent-donker); border-color: transparent; }
+  .zoek { border: 0; background: var(--vlak); font: inherit; color: var(--tekst); }
+  .raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+  .kaart { background: var(--vlak); border-radius: 8px; box-shadow: var(--schaduw); padding: 20px; display: flex; flex-direction: column; gap: 10px; transition: box-shadow .2s; animation: in .3s both; }
+  .kaart:hover { box-shadow: var(--schaduw-hoog); }
+  @keyframes in { from { opacity: 0; transform: translateY(6px); } }
+  .voorbeeld { width: calc(100% + 40px); margin: -20px -20px 4px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px 8px 0 0; background: #f1f3f4; }
+  .kop { display: flex; gap: 12px; align-items: center; }
+  .letter { width: 48px; height: 48px; border-radius: 12px; display: grid; place-items: center; font-size: 20px; font-weight: 500; flex: none; object-fit: cover; }
+  .kop b { display: block; font-size: 16px; font-weight: 500; }
+  .zacht { color: var(--zacht); font-size: 13px; }
+  .beschr { color: var(--tekst-2); flex: 1; margin: 0; }
+  .labels { display: flex; flex-wrap: wrap; gap: 6px; }
+  .pil { font-size: 12px; font-weight: 500; padding: 2px 9px; border-radius: 99px; background: #f1f3f4; color: var(--zacht); }
+  .pil.goed { background: var(--goed-licht); color: var(--goed); }
+  .pil.accent { background: var(--accent-licht); color: var(--accent-donker); }
+  .voet { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .knop { display: inline-flex; align-items: center; height: 36px; padding: 0 16px; border-radius: 4px; background: var(--accent); color: #fff; font-weight: 500; text-decoration: none; border: 0; cursor: pointer; }
+  .knop:hover { background: var(--accent-donker); }
+  .knop.tweede { background: var(--vlak); color: var(--accent); border: 1px solid var(--lijn-sterk); }
+  details.rechten { font-size: 13px; color: var(--tekst-2); }
+  details.rechten summary { cursor: pointer; color: var(--zacht); }
+  .leeg { background: var(--vlak); border-radius: 8px; box-shadow: var(--schaduw); padding: 48px 24px; text-align: center; color: var(--zacht); }
+  .leeg b { display: block; color: var(--tekst); font-size: 16px; font-weight: 500; margin-bottom: 4px; }
+  .strook { background: var(--vlak); border-top: 1px solid var(--lijn); }
+  .uitleg { max-width: 1120px; margin: 0 auto; padding: 48px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 40px; text-align: center; }
+  .uitleg .rond { width: 56px; height: 56px; border-radius: 50%; background: var(--accent-licht); color: var(--accent); display: grid; place-items: center; margin: 0 auto 14px; }
+  .uitleg svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .uitleg h2 { font-size: 17px; font-weight: 500; margin: 0 0 6px; }
+  .uitleg p { margin: 0 auto; color: var(--tekst-2); max-width: 300px; }
+  footer { text-align: center; color: var(--zacht); font-size: 13px; padding: 24px; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<header><div class="balk"><img src="logo.svg" alt=""><b>Collegio-plugins</b>
+  <nav><a href="https://github.com/collegio-app/collegio-plugins/blob/main/PLUGINS.md">Zelf maken</a><a href="https://github.com/collegio-app/collegio-plugins">GitHub</a></nav></div></header>
+<section class="held">
+  <h1>Plugins voor Collegio</h1>
+  <p>Thema's en handige extra's, gemaakt door studenten.</p>
+  <input class="zoek" type="search" placeholder="Zoek een thema of plugin" aria-label="Plugins zoeken">
+</section>
+<main>
+  <div class="gereedschap" role="toolbar" aria-label="Filter">
+    <button class="chip" data-f="alles" aria-pressed="true">Alles</button>
+    <button class="chip" data-f="thema" aria-pressed="false">Thema's</button>
+    <button class="chip" data-f="uitbreiding" aria-pressed="false">Uitbreidingen</button>
+    <span class="hint">Installeren opent Collegio. Je ziet eerst wat de plugin doet.</span>
+  </div>
+  <div id="lijst" class="raster" aria-live="polite"></div>
+</main>
+<section class="strook" aria-label="Hoe het werkt"><div class="uitleg">
+  <div><div class="rond"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
+    <h2>Eerst gecontroleerd</h2><p>Een thema verandert alleen hoe Collegio eruitziet. Plugins die meer kunnen, lezen we eerst na.</p></div>
+  <div><div class="rond"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
+    <h2>Je opnames blijven van jou</h2><p>Plugins mogen je opnames en transcripten nooit versturen. Je ziet vooraf wat een plugin doet.</p></div>
+  <div><div class="rond"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div>
+    <h2>Zelf iets maken</h2><p>Een idee voor een thema of extra functie? Bouw het in Collegio en zet het hier neer. <a href="https://github.com/collegio-app/collegio-plugins/blob/main/PLUGINS.md">Zo werkt het</a></p></div>
+</div></section>
+<footer>Collegio-plugins · <a href="https://github.com/collegio-app/collegio-plugins/issues/new">Probleem melden</a></footer>
+<script>
+const KLEUR = [["#e8eaf6", "#303f9f"], ["#fef7e0", "#8a6100"], ["#e6f4ea", "#137333"], ["#feefe3", "#b3540a"], ["#f1f3f4", "#3c4043"]];
+const RECHT = { netwerk: "maakt verbinding met internet", inloggen: "opent een inlogvenster", bestanden_lezen: "leest je collegemateriaal",
+  bestanden_schrijven: "voegt bestanden toe", planning: "leest en wijzigt je planning", meldingen: "laat meldingen zien", claude: "geeft Claude extra gereedschap" };
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const veilig = u => /^https:\/\//.test(u || "") ? u : "";
+let ALLES = [], FILTER = "alles", ZOEK = "";
+function teken() {
+  const el = document.getElementById("lijst");
+  const lijst = ALLES.filter(p => (FILTER === "alles" || p.soort === FILTER) && (!ZOEK || (p.naam + " " + p.beschrijving + " " + (p.maker?.naam || "")).toLowerCase().includes(ZOEK)));
+  if (!ALLES.length) { el.innerHTML = `<div class="leeg" style="grid-column:1/-1"><b>Nog geen plugins</b>De winkel is net open. Maak jij de eerste? <a href="https://github.com/collegio-app/collegio-plugins/blob/main/PLUGINS.md">Zo begin je</a></div>`; return; }
+  if (!lijst.length) { el.innerHTML = `<div class="leeg" style="grid-column:1/-1"><b>Niets gevonden</b>Probeer een ander woord of filter.</div>`; return; }
+  el.innerHTML = lijst.map((p, i) => { const k = KLEUR[[...p.id].reduce((a, c) => a + c.charCodeAt(0), 0) % 5];
+    return `<article class="kaart" style="animation-delay:${Math.min(i, 8) * 30}ms">
+      ${veilig(p.afbeelding) ? `<img class="voorbeeld" src="${esc(p.afbeelding)}" alt="" loading="lazy">` : ""}
+      <div class="kop">${veilig(p.icoon) ? `<img class="letter" src="${esc(p.icoon)}" alt="">` : `<span class="letter" style="background:${k[0]};color:${k[1]}" aria-hidden="true">${esc(p.naam[0])}</span>`}
+        <div><b>${esc(p.naam)}</b><span class="zacht">door ${esc(p.maker?.naam || "onbekend")}</span></div></div>
+      <p class="beschr">${esc((p.beschrijving || "").slice(0, 300))}</p>
+      <div class="labels">${p.geverifieerd ? '<span class="pil goed">Geverifieerd</span>' : ""}${p.code ? '<span class="pil">Code</span>' : ""}${p.soort === "thema" ? '<span class="pil accent">Thema</span>' : ""}</div>
+      ${(p.rechten || []).length || (p.privacy?.stuurt_naar || []).length ? `<details class="rechten"><summary>Wat deze plugin mag</summary><ul>${(p.rechten || []).map(r => `<li>${esc(RECHT[r] || r)}</li>`).join("")}
+        ${(p.privacy?.stuurt_naar || []).length ? `<li>stuurt gegevens naar ${esc(p.privacy.stuurt_naar.join(", "))}</li>` : ""}</ul></details>` : `<span class="zacht">Stuurt niets van je computer weg.</span>`}
+      <div class="voet"><span class="zacht">versie ${esc(p.versie)}</span>
+        ${p.code && !p.geverifieerd ? `<span class="pil">Wacht op verificatie</span>` : `<a class="knop" href="collegio://installeren?id=${encodeURIComponent(p.id)}">Installeren</a>`}</div>
+    </article>`; }).join("");
+}
+document.querySelectorAll("[data-f]").forEach(b => b.onclick = () => { FILTER = b.dataset.f; document.querySelectorAll("[data-f]").forEach(x => x.setAttribute("aria-pressed", x === b)); teken(); });
+document.querySelector(".zoek").oninput = e => { ZOEK = e.target.value.trim().toLowerCase(); teken(); };
+fetch("index.json", { cache: "no-store" }).then(r => r.json()).then(d => { ALLES = (d.plugins || []).filter(p => p && p.id && p.naam); teken(); })
+  .catch(() => { document.getElementById("lijst").innerHTML = `<div class="leeg" style="grid-column:1/-1"><b>De lijst kon niet laden</b>Probeer het later opnieuw.</div>`; });
+</script>
+</body>
+</html>
