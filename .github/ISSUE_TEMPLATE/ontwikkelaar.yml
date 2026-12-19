@@ -1,0 +1,28 @@
+name: Ontwikkelaarstoegang aanvragen
+description: Vraag een persoonlijke sleutel aan om plugins te maken en te publiceren.
+title: "Ontwikkelaarstoegang: "
+labels: ["ontwikkelaar"]
+body:
+  - type: input
+    id: naam
+    attributes:
+      label: Je naam
+      description: Zo verschijn je als maker in de winkel.
+    validations:
+      required: true
+  - type: textarea
+    id: plannen
+    attributes:
+      label: Wat wil je maken?
+      description: Een paar zinnen is genoeg.
+    validations:
+      required: true
+  - type: checkboxes
+    id: regels
+    attributes:
+      label: Afspraken
+      options:
+        - label: Ik ken de regels in PLUGINS.md, ook dat opnames en transcripten nooit de computer van een student verlaten.
+          required: true
+        - label: Ik begrijp dat mijn sleutel persoonlijk is en kan worden ingetrokken bij misbruik.
+          required: true
