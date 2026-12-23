@@ -109,7 +109,7 @@
     {
       "id": "collegio-app.motivator",
       "naam": "Motivator",
-      "versie": "1.0.0",
+      "versie": "1.0.1",
       "soort": "uitbreiding",
       "beschrijving": "Een blok op je dashboard met je voortgang deze week, je reeks studiedagen en een zin die je op gang helpt. Kies zelf de toon: vriendelijk, droog of streng.",
       "maker": {
@@ -124,8 +124,8 @@
       "privacy": {
         "stuurt_naar": []
       },
-      "download": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.motivator-1.0.0.zip",
-      "sha256": "072e368f65a569be656d51936fde2c169e7177b68306b356e2c4ff550350beb3",
+      "download": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.motivator-1.0.1.zip",
+      "sha256": "40c34904b34f698eaa6710abaed8176264091b8ffebaa2cb71de7010f83bab77",
       "code": false,
       "icoon": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.motivator.png"
     },
@@ -196,7 +196,7 @@
     {
       "id": "collegio-app.talen",
       "naam": "Talen",
-      "versie": "1.1.0",
+      "versie": "1.2.0",
       "soort": "uitbreiding",
       "beschrijving": "Zet Collegio in het Engels, Chinees, Hindi, Spaans, Arabisch, Frans, Duits, Portugees, Russisch of Indonesisch. Nieuwe samenvattingen schrijft Claude in dezelfde taal, of in een taal die je zelf kiest. Je eigen teksten blijven onvertaald.",
       "maker": {
@@ -208,8 +208,8 @@
       "privacy": {
         "stuurt_naar": []
       },
-      "download": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.talen-1.1.0.zip",
-      "sha256": "e4231826986686b12d7a60fabba133071c8a138d2a00fc897ba4642e0427ef40",
+      "download": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.talen-1.2.0.zip",
+      "sha256": "fd5ab3dc5f29ff5c0e4ca622d11e868daf9badc4886711174f6309b323773961",
       "code": false,
       "icoon": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.talen.png"
     },
