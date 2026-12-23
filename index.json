@@ -25,22 +25,22 @@
     {
       "id": "collegio-app.eigen-indeling",
       "naam": "Eigen indeling",
-      "versie": "1.0.0",
+      "versie": "2.0.0",
       "soort": "uitbreiding",
-      "beschrijving": "Deel je dashboard en menu zelf in: sleep blokken naar boven, naar de hoofd- of zijkolom of naar onder, verberg wat je niet gebruikt en kies de volgorde in het menu.",
+      "beschrijving": "Richt Collegio helemaal zelf in. Zet de blokken op je dashboard in een vrij raster en kies hoe breed elk blok is. Bepaal de volgorde in de zijbalk, verberg wat je niet gebruikt, zet de zijbalk rechts of laat hem ingeklapt starten.",
       "maker": {
         "naam": "Collegio",
         "github": "collegio-app"
       },
-      "collegio": ">=1.3",
+      "collegio": ">=1.4",
       "rechten": [
         "indeling"
       ],
       "privacy": {
         "stuurt_naar": []
       },
-      "download": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.eigen-indeling-1.0.0.zip",
-      "sha256": "9efcb775db39ce499d4dc2aa7c865ccc07b1d033d81e7289a2b66bb8fa9527c3",
+      "download": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.eigen-indeling-2.0.0.zip",
+      "sha256": "b4fbf26163f6ae84d886c8c69f1e247b3ef9955a3bd467e94b1856a51b34a573",
       "code": false,
       "icoon": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.eigen-indeling.png"
     },
@@ -196,9 +196,9 @@
     {
       "id": "collegio-app.talen",
       "naam": "Talen",
-      "versie": "1.0.0",
+      "versie": "1.1.0",
       "soort": "uitbreiding",
-      "beschrijving": "Zet Collegio in het Engels, Chinees, Hindi, Spaans, Arabisch, Frans, Bengaals, Portugees, Russisch of Indonesisch. Engels is volledig, Spaans en Frans bijna; bij de andere talen zijn de belangrijkste knoppen vertaald. Je eigen teksten blijven onvertaald.",
+      "beschrijving": "Zet Collegio in het Engels, Chinees, Hindi, Spaans, Arabisch, Frans, Duits, Portugees, Russisch of Indonesisch. Nieuwe samenvattingen schrijft Claude in dezelfde taal, of in een taal die je zelf kiest. Je eigen teksten blijven onvertaald.",
       "maker": {
         "naam": "Collegio",
         "github": "collegio-app"
@@ -208,8 +208,8 @@
       "privacy": {
         "stuurt_naar": []
       },
-      "download": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.talen-1.0.0.zip",
-      "sha256": "62dc624127a69bdbf8f26dbdfe5931edabb8a66d5063b341ae06bf7f42a3a3e4",
+      "download": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.talen-1.1.0.zip",
+      "sha256": "e4231826986686b12d7a60fabba133071c8a138d2a00fc897ba4642e0427ef40",
       "code": false,
       "icoon": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.talen.png"
     },
