@@ -131,10 +131,10 @@
     },
     {
       "id": "collegio-app.nalezer",
-      "naam": "Nalezer",
-      "versie": "1.0.0",
+      "naam": "AI 2.0",
+      "versie": "2.0.0",
       "soort": "uitbreiding",
-      "beschrijving": "Laat Claude elke samenvatting nog een keer kritisch nalezen en verbeteren: dezelfde stijl over alle colleges, niets vergeten, eigen voorbeelden, begrippenlijst, tentamenvragen en meer. Met een kwaliteitsmeter voor al je samenvattingen.",
+      "beschrijving": "Laat Claude elke samenvatting kritisch nalezen en verbeteren, en er diagrammen bij maken: stroomschema's, beslisbomen, mindmaps, tijdlijnen en partijenschema's. Met een kwaliteitsmeter en een eigen scherm voor al je diagrammen.",
       "maker": {
         "naam": "Collegio",
         "github": "collegio-app"
@@ -146,8 +146,8 @@
       "privacy": {
         "stuurt_naar": []
       },
-      "download": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.nalezer-1.0.0.zip",
-      "sha256": "685b33a5dd5e83bf318de9f0b51c83d0e31166cb204a714c1723fed3ce336f3e",
+      "download": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.nalezer-2.0.0.zip",
+      "sha256": "7936d3c17fd9b8f09efb4dba6b37823a74c7fd93d9672b8834a06d439cf99579",
       "code": false,
       "icoon": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.nalezer.png"
     },
