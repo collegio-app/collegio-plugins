@@ -1,6 +1,263 @@
 {
   "versie": 1,
-  "bijgewerkt": "2026-12-19",
-  "plugins": [],
+  "bijgewerkt": "2026-12-23",
+  "plugins": [
+    {
+      "id": "collegio-app.bordeaux",
+      "naam": "Bordeaux",
+      "versie": "1.0.0",
+      "soort": "thema",
+      "beschrijving": "Diep wijnrood met zachte grijzen. Statig zonder zwaar te worden.",
+      "maker": {
+        "naam": "Collegio",
+        "github": "collegio-app"
+      },
+      "collegio": ">=1.1",
+      "rechten": [],
+      "privacy": {
+        "stuurt_naar": []
+      },
+      "download": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.bordeaux-1.0.0.zip",
+      "sha256": "609012f8dfbfa01c7ef147b90947b401e633697b27ecb51001b7735441642970",
+      "code": false,
+      "icoon": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.bordeaux.png"
+    },
+    {
+      "id": "collegio-app.eigen-indeling",
+      "naam": "Eigen indeling",
+      "versie": "1.0.0",
+      "soort": "uitbreiding",
+      "beschrijving": "Deel je dashboard en menu zelf in: sleep blokken naar boven, naar de hoofd- of zijkolom of naar onder, verberg wat je niet gebruikt en kies de volgorde in het menu.",
+      "maker": {
+        "naam": "Collegio",
+        "github": "collegio-app"
+      },
+      "collegio": ">=1.3",
+      "rechten": [
+        "indeling"
+      ],
+      "privacy": {
+        "stuurt_naar": []
+      },
+      "download": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.eigen-indeling-1.0.0.zip",
+      "sha256": "9efcb775db39ce499d4dc2aa7c865ccc07b1d033d81e7289a2b66bb8fa9527c3",
+      "code": false,
+      "icoon": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.eigen-indeling.png"
+    },
+    {
+      "id": "collegio-app.hoog-contrast",
+      "naam": "Hoog contrast",
+      "versie": "1.0.0",
+      "soort": "thema",
+      "beschrijving": "Zwart op wit met duidelijke randen, grotere letters en goed zichtbare focus. Prettig bij slechtziendheid of in fel licht.",
+      "maker": {
+        "naam": "Collegio",
+        "github": "collegio-app"
+      },
+      "collegio": ">=1.1",
+      "rechten": [],
+      "privacy": {
+        "stuurt_naar": []
+      },
+      "download": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.hoog-contrast-1.0.0.zip",
+      "sha256": "ef04e2ba940c1f57c5fab3983d288e65799531077bceef9e0dccdc8260b06f1b",
+      "code": false,
+      "icoon": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.hoog-contrast.png"
+    },
+    {
+      "id": "collegio-app.lavendel",
+      "naam": "Lavendel",
+      "versie": "1.0.0",
+      "soort": "thema",
+      "beschrijving": "Zacht paars en ronde vormen. Vriendelijk en licht.",
+      "maker": {
+        "naam": "Collegio",
+        "github": "collegio-app"
+      },
+      "collegio": ">=1.1",
+      "rechten": [],
+      "privacy": {
+        "stuurt_naar": []
+      },
+      "download": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.lavendel-1.0.0.zip",
+      "sha256": "f9f81bbc02bffc6f6663a8195aeb746b6043169490faf2cd760de114d24da7ef",
+      "code": false,
+      "icoon": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.lavendel.png"
+    },
+    {
+      "id": "collegio-app.extra-meldingen",
+      "naam": "Extra meldingen",
+      "versie": "1.0.0",
+      "soort": "uitbreiding",
+      "beschrijving": "Kies zelf bij welke momenten Windows je een seintje geeft: een nieuw college, klaar met ophalen, de start van de dag of een afgevinkte taak. Met je eigen tekst als je wilt.",
+      "maker": {
+        "naam": "Collegio",
+        "github": "collegio-app"
+      },
+      "collegio": ">=1.1",
+      "rechten": [
+        "meldingen"
+      ],
+      "privacy": {
+        "stuurt_naar": []
+      },
+      "download": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.extra-meldingen-1.0.0.zip",
+      "sha256": "44a98d747884e1fd5f95e6aba33f7ca0c111a217c99fcca64a0b78da0537f8a0",
+      "code": false,
+      "icoon": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.extra-meldingen.png"
+    },
+    {
+      "id": "collegio-app.motivator",
+      "naam": "Motivator",
+      "versie": "1.0.0",
+      "soort": "uitbreiding",
+      "beschrijving": "Een blok op je dashboard met je voortgang deze week, je reeks studiedagen en een zin die je op gang helpt. Kies zelf de toon: vriendelijk, droog of streng.",
+      "maker": {
+        "naam": "Collegio",
+        "github": "collegio-app"
+      },
+      "collegio": ">=1.3",
+      "rechten": [
+        "planning",
+        "meldingen"
+      ],
+      "privacy": {
+        "stuurt_naar": []
+      },
+      "download": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.motivator-1.0.0.zip",
+      "sha256": "072e368f65a569be656d51936fde2c169e7177b68306b356e2c4ff550350beb3",
+      "code": false,
+      "icoon": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.motivator.png"
+    },
+    {
+      "id": "collegio-app.nalezer",
+      "naam": "Nalezer",
+      "versie": "1.0.0",
+      "soort": "uitbreiding",
+      "beschrijving": "Laat Claude elke samenvatting nog een keer kritisch nalezen en verbeteren: dezelfde stijl over alle colleges, niets vergeten, eigen voorbeelden, begrippenlijst, tentamenvragen en meer. Met een kwaliteitsmeter voor al je samenvattingen.",
+      "maker": {
+        "naam": "Collegio",
+        "github": "collegio-app"
+      },
+      "collegio": ">=1.1",
+      "rechten": [
+        "bestanden_lezen"
+      ],
+      "privacy": {
+        "stuurt_naar": []
+      },
+      "download": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.nalezer-1.0.0.zip",
+      "sha256": "685b33a5dd5e83bf318de9f0b51c83d0e31166cb204a714c1723fed3ce336f3e",
+      "code": false,
+      "icoon": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.nalezer.png"
+    },
+    {
+      "id": "collegio-app.notities",
+      "naam": "Notities",
+      "versie": "1.0.0",
+      "soort": "uitbreiding",
+      "beschrijving": "Een eigen notitieboek in Collegio, zoals OneNote: per vak pagina's met je aantekeningen, opmaak met eenvoudige tekens, zoeken door alles en automatisch bewaren. Alleen op je eigen computer.",
+      "maker": {
+        "naam": "Collegio",
+        "github": "collegio-app"
+      },
+      "collegio": ">=1.3",
+      "rechten": [
+        "bestanden_lezen"
+      ],
+      "privacy": {
+        "stuurt_naar": []
+      },
+      "download": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.notities-1.0.0.zip",
+      "sha256": "f27a3fff5dc6cf6a325643139873d7f43f19edcdb8d223ad739f635fb111d8ad",
+      "code": false,
+      "icoon": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.notities.png"
+    },
+    {
+      "id": "collegio-app.oceaan",
+      "naam": "Oceaan",
+      "versie": "1.0.0",
+      "soort": "thema",
+      "beschrijving": "Helder zeeblauw met koele grijstinten. Fris en duidelijk, met iets rondere vormen.",
+      "maker": {
+        "naam": "Collegio",
+        "github": "collegio-app"
+      },
+      "collegio": ">=1.1",
+      "rechten": [],
+      "privacy": {
+        "stuurt_naar": []
+      },
+      "download": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.oceaan-1.0.0.zip",
+      "sha256": "dc649daadb5f147844285ed039ebda1185e2828ae2319036c9a4f8f769982992",
+      "code": false,
+      "icoon": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.oceaan.png"
+    },
+    {
+      "id": "collegio-app.talen",
+      "naam": "Talen",
+      "versie": "1.0.0",
+      "soort": "uitbreiding",
+      "beschrijving": "Zet Collegio in het Engels, Chinees, Hindi, Spaans, Arabisch, Frans, Bengaals, Portugees, Russisch of Indonesisch. Engels is volledig, Spaans en Frans bijna; bij de andere talen zijn de belangrijkste knoppen vertaald. Je eigen teksten blijven onvertaald.",
+      "maker": {
+        "naam": "Collegio",
+        "github": "collegio-app"
+      },
+      "collegio": ">=1.3",
+      "rechten": [],
+      "privacy": {
+        "stuurt_naar": []
+      },
+      "download": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.talen-1.0.0.zip",
+      "sha256": "62dc624127a69bdbf8f26dbdfe5931edabb8a66d5063b341ae06bf7f42a3a3e4",
+      "code": false,
+      "icoon": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.talen.png"
+    },
+    {
+      "id": "collegio-app.werkbank",
+      "naam": "Werkbank",
+      "versie": "1.0.0",
+      "soort": "uitbreiding",
+      "beschrijving": "Gereedschap voor makers van plugins: alle plugins met hun fouten, een logboek van gebeurtenissen, een manifestcontrole met voorbeelden, een themalab en een brugtester. Werkt alleen met de ontwikkelaarsmodus aan.",
+      "maker": {
+        "naam": "Collegio",
+        "github": "collegio-app"
+      },
+      "collegio": ">=1.3",
+      "rechten": [
+        "ontwikkelaar",
+        "bestanden_lezen",
+        "planning",
+        "meldingen"
+      ],
+      "privacy": {
+        "stuurt_naar": []
+      },
+      "download": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.werkbank-1.0.0.zip",
+      "sha256": "ebbfc8157c899bc6740284baf1f4c0740134e837fcaf84efe99ea236f6c2fc27",
+      "code": false,
+      "icoon": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.werkbank.png"
+    },
+    {
+      "id": "collegio-app.zandsteen",
+      "naam": "Zandsteen",
+      "versie": "1.0.0",
+      "soort": "thema",
+      "beschrijving": "Warme papiertinten en bruin, rustig voor de ogen bij lang lezen. Koppen in een klassieke letter.",
+      "maker": {
+        "naam": "Collegio",
+        "github": "collegio-app"
+      },
+      "collegio": ">=1.1",
+      "rechten": [],
+      "privacy": {
+        "stuurt_naar": []
+      },
+      "download": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.zandsteen-1.0.0.zip",
+      "sha256": "f53617804fa3a8b76c0521280c9745e4a27748fa50a698ef4b6aae9ac8004401",
+      "code": false,
+      "icoon": "https://collegio-app.github.io/collegio-plugins/pakketten/collegio-app.zandsteen.png"
+    }
+  ],
   "ingetrokken": []
 }
